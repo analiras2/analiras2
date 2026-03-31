@@ -31,19 +31,6 @@ Tenho aprofundado minha atuação em **design de software e uso de IA como ferra
  
  ---
 
-## 📊 GitHub Insights
-
-<div align="left">
-  <a href="https://github.com/analiras2">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=analiras2&layout=compact&langs_count=5&theme=gruvbox" />
-  </a>
-  <a href="https://github.com/analiras2">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=analiras2&show_icons=true&theme=gruvbox&include_all_commits=true&count_private=true" />
-  </a>
-</div>
-
----
-
 ## ⚙️ Stack Principal
 
 <div style="display: inline-block">
