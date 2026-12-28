@@ -1,50 +1,27 @@
-# 👋 Olá, eu sou a Analira Scalabrini
+# Olá, eu sou a Analira Scalabrini
 
 ### Software Engineer | Mobile & Frontend Architecture | AI-Driven Development
 
-Sou desenvolvedora com mais de 10 anos de experiência construindo aplicações frontend e mobile. Hoje, meu foco está em ir além da implementação — atuando na **definição de arquiteturas, tomada de decisão técnica e construção de sistemas escaláveis e resilientes**.
+Desenvolvedora com mais de 10 anos de experiência em aplicações frontend e mobile de grande escala — varejo, aviação e financeiro. Hoje meu foco é ir além da implementação: **arquitetura, decisão técnica e sistemas escaláveis e resilientes**, com **IA como ferramenta de engenharia** e revisão humana no loop.
 
-Tenho aprofundado minha atuação em **design de software e uso de IA como ferramenta de engenharia**, explorando como acelerar desenvolvimento sem comprometer qualidade.
+## Foco atual
 
----
+- **Arquitetura de Software** — Design Patterns (GoF), MVVM, Clean Architecture, sistemas orientados a eventos, escalabilidade em apps mobile
+- **IA aplicada ao desenvolvimento** — agentes de IA no fluxo diário, ferramentas internas de automação, AI-first mindset sem abrir mão de qualidade
+- **Performance em Mobile** — otimização de renderização no React Native, animações com Reanimated, ciclo de vida e memória
+- **Dados e analytics em apps** — instrumentação de eventos, contratos de tracking e validação (Amplitude)
 
-## 🧠 Foco Atual
+## Projetos em destaque
 
-* **Arquitetura de Software**
+- **[ggastos](https://github.com/analiras2/ggastos)** — App de finanças pessoais em React Native (Expo) + Supabase, centrado em planejado vs. realizado: importação de faturas em CSV, conciliação, dashboard e fechamento mensal.
+- **[impression-kit](https://github.com/analiras2/impression-kit)** — Biblioteca TypeScript para tracking de eventos de visibilidade com batching, deduplicação e estratégias de flush configuráveis. Pensada para feeds e analytics.
+- **[suliv](https://github.com/analiras2/suliv)** — Produto plant-based em monorepo (app, API e admin): receitas e execução guiada para uma alimentação mais sustentável no dia a dia.
 
-  * Design Patterns (GoF)
-  * Separação de responsabilidades (MVVM, Clean Architecture)
-  * Sistemas orientados a eventos (Observer, Pub/Sub)
-  * Escalabilidade em apps mobile
+## Stack principal
 
-* **AI aplicada ao desenvolvimento**
+TypeScript · JavaScript · React Native · React · Next.js · Node.js · Redux · Jest · React Native Testing Library · Detox · Amplitude
 
-  * Uso de IA como copiloto de engenharia
-  * Criação de ferramentas internas para automação de código
-  * Design de soluções com AI-first mindset
+## Contato
 
-* **Performance em Mobile**
-
-  * Otimização de renderização no React Native
-  * Animações de alta performance com Reanimated
-  * Controle fino de ciclo de vida e memória
- 
- ---
-
-## ⚙️ Stack Principal
-
-<div style="display: inline-block">
-  <img align="center" alt="Analira-TS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Analira-JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Analira-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Analira-ReactNative" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/react-native-1.svg">
-  <img align="center" alt="Analira-Node" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-</div>
-
----
-
-## 📫 Contato
-
-* LinkedIn: https://www.linkedin.com/in/analirascalabrini/
-* Email: [analira.scalabrini@gmail.com](mailto:analira.scalabrini@gmail.com)
-
+- LinkedIn: [linkedin.com/in/analirascalabrini](https://www.linkedin.com/in/analirascalabrini/)
+- Email: [analira.scalabrini@gmail.com](mailto:analira.scalabrini@gmail.com)
